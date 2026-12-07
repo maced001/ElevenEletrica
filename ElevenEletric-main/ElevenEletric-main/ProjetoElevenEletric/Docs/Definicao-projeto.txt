@@ -1,0 +1,92 @@
+tipos de cliente:
+PJ e pessoa fisica
+
+problema do cliente:
+Necesside de um profissional da area de eletrica
+
+O que o sistema vai resolvere: 
+Solicitação de visita do profissional, para analise do trabalho;
+Envio de materiais necessarios para a utilização do profissional;
+Data estimada de termino do serviço;
+valor estimado(ao decorrer do serviço), Valor final.
+
+Nome do projeto: Eleven ELetrica
+
+2
+Jhonatan Nogueira Rodrigues:Back-end, Banco de Dados
+Nathan dos Santos Macedo:Documentação/Testes
+Gabriel Soares de Carvalho: Front-end
+Alexandre dos Santos Santiago: back-end
+
+3
+Desktop Para:
+Eleticistas e administradores;
+
+Web para:
+Clientes.
+
+Relacionamento:
+O clientre se cadastra, solicita o serviço e envia os detalhes do local onde será feita a avaliação.
+No desktop administradores recebem a solicitação de serviço e repassam para a equipe de eletrcistas. Após a cofirmação da visita cliente e funcionarios poderao ver detealhes sobre a obra, porem só a equipe de eetricistas pode solicitrar mais material, e o cliente pode solicitar uma reunião com a administração,
+
+
+4
+RF01 - O sistema deve permitir clientes e eletrcistas anexar arquivos(PDF, IMG, DWG etc
+
+RF02 - O sistema deve disponibilizar um formulário para clientes solicitarem cotações, contendo campos para nome da empresa, CNPJ, contato, tipo de serviço (rede aérea, subterrânea, subestação, manutenção), nível de tensão (baixa, média, alta) e localização da obra.
+ 
+RF03 - O sistema deve permitir a emissão de notificações de nova mensagem na obra para o cliente.
+
+RF04 - O sistema deve mostrar o status da obra.
+
+RRF05 - O sistema deve exibir quantos eletricstas estão trabalhando na obra
+
+RF05 - O sistema deve permitir eletrecistas solicitarem materiais.
+
+RF06 - O sistema deve calcular automaticamente um valor estimado e se ele está encaixando no esperado pelo cliente.
+
+RF07 - O sistema deve exibir as datas de pedidos.
+
+RF08 - O sistema deve permitir administradores cadastrar ou excluir obras.
+
+RNF01 - O sistema deve usar MySQL
+
+RNF02 - O sistema deve ser responsivo
+
+RNF03 - O sistema deve ter controle de acesso.
+
+5
+Usuario
+
+id, nome, email, senha, telefone, perfil (cliente, eletricista, admin)
+
+Cliente
+
+id, usuario_id, tipo_pessoa (PF ou PJ), cpf_cnpj, nome_empresa, contato
+
+Obra
+
+id, cliente_id, tipo_servico (rede aérea, subterrânea, subestação, manutenção), nivel_tensao (baixa, média, alta), localizacao, status, data_pedido, data_termino_estimada, valor_estimado, valor_final, dentro_do_esperado
+
+EquipeObra
+
+id, obra_id, eletricista_id
+
+PedidoMaterial
+
+id, obra_id, eletricista_id, descricao, quantidade, status, data_pedido
+
+Anexo
+
+id, obra_id, usuario_id, nome_arquivo, tipo_arquivo, url
+
+MensagemReuniao
+
+id, obra_id, remetente_id, tipo (mensagem ou reunião), conteudo, data_envio, notificado
+--------------------------------------------------------------------------------------------
+6
+- Backend: .NET + C#
+- Desktop: Windows Forms
+- Web: MVC (HTML, CSS, JavaScript, Bootstrap)
+- Banco: MySQL + NuGet
+- API: Node.js
